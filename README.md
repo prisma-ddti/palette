@@ -137,3 +137,9 @@ Untuk mengunci satu mode, pasang `data-theme="light"` atau `data-theme="dark"` p
 Fungsi `light-dark()` memerlukan Chrome 123, Firefox 120, Safari 17.5, atau versi yang lebih baru.
 
 </details>
+
+## Untuk AI Agent
+
+```text
+Use the color palette in https://raw.githubusercontent.com/prisma-ddti/palette/main/README.md. Use only its --color-* CSS variables and follow its usage rules.
+```
