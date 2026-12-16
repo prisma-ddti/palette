@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1150" viewBox="0 0 1200 1150" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1192" viewBox="0 0 1200 1192" role="img" aria-labelledby="title desc">
 	<title id="title">Color palette of Perpustakaan dan Kearsipan UNISMA</title>
-	<desc id="desc">Primary teal #027E82, accent amber #FBA100, teal, neutral, and amber scales, and sample interfaces in light mode and dark mode.</desc>
+	<desc id="desc">Primary teal #027E82, accent amber #FBA100, teal, neutral, and amber scales, status colors, and sample interfaces in light mode and dark mode.</desc>
 	<style>
 		text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 		.title { font-size: 26px; font-weight: 700; fill: #192121; }
@@ -12,7 +12,7 @@
 		.sw { stroke: #CCD7D7; stroke-width: 1; }
 	</style>
 
-	<rect width="1200" height="1150" fill="#EDF4F4"/>
+	<rect width="1200" height="1192" fill="#EDF4F4"/>
 	<text x="40" y="56" class="title">Perpustakaan dan Kearsipan UNISMA · Color Palette</text>
 
 	<text x="40" y="100" class="label">Brand colors</text>
@@ -57,9 +57,9 @@
 	<g transform="translate(244.8 560)"><rect class="sw" width="96" height="80" rx="8" fill="#9D6300"/><text x="10" y="22" class="step w">700</text><text x="10" y="68" class="hex w">#9D6300</text></g>
 
 	<g>
-		<rect x="40" y="672" width="552" height="440" rx="16" fill="#FFFFFF" stroke="#DCE7E7"/>
+		<rect x="40" y="672" width="552" height="480" rx="16" fill="#FFFFFF" stroke="#DCE7E7"/>
 		<text x="64" y="704" font-size="16" font-weight="600" fill="#192121">Light mode</text>
-		<rect x="64" y="722" width="504" height="366" rx="12" fill="#F6FAFA" stroke="#DCE7E7"/>
+		<rect x="64" y="722" width="504" height="408" rx="12" fill="#F6FAFA" stroke="#DCE7E7"/>
 		<rect x="88" y="746" width="132" height="26" rx="13" fill="#FBA100"/>
 		<text x="154" y="764" text-anchor="middle" font-size="13" font-weight="600" fill="#091111">New collection</text>
 		<rect x="232" y="746" width="150" height="26" rx="13" fill="#E6F6F6"/>
@@ -76,13 +76,21 @@
 		<rect x="356" y="958" width="120" height="44" rx="8" fill="#027E82"/>
 		<rect x="352" y="954" width="128" height="52" rx="11" fill="none" stroke="#027E82" stroke-width="2"/>
 		<text x="416" y="985" text-anchor="middle" font-size="15" font-weight="600" fill="#FFFFFF">Focus</text>
-		<text x="88" y="1054" font-size="15" font-weight="600" fill="#9D6300">Featured: Rare manuscripts</text>
+		<rect x="88" y="1026" width="108" height="28" rx="6" fill="#E0F7E4" stroke="#007E38"/>
+		<text x="142" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#007E38">Success</text>
+		<rect x="204" y="1026" width="108" height="28" rx="6" fill="#FFECE2" stroke="#AE5001"/>
+		<text x="258" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#AE5001">Warning</text>
+		<rect x="320" y="1026" width="108" height="28" rx="6" fill="#FFEBE9" stroke="#C13C3B"/>
+		<text x="374" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#C13C3B">Danger</text>
+		<rect x="436" y="1026" width="108" height="28" rx="6" fill="#E7F1FF" stroke="#0D6BCC"/>
+		<text x="490" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#0D6BCC">Info</text>
+		<text x="88" y="1098" font-size="15" font-weight="600" fill="#9D6300">Featured: Rare manuscripts</text>
 	</g>
 
 	<g>
-		<rect x="608" y="672" width="552" height="440" rx="16" fill="#091111" stroke="#464F4F"/>
+		<rect x="608" y="672" width="552" height="480" rx="16" fill="#091111" stroke="#464F4F"/>
 		<text x="632" y="704" font-size="16" font-weight="600" fill="#F6FAFA">Dark mode</text>
-		<rect x="632" y="722" width="504" height="366" rx="12" fill="#192121" stroke="#464F4F"/>
+		<rect x="632" y="722" width="504" height="408" rx="12" fill="#192121" stroke="#464F4F"/>
 		<rect x="656" y="746" width="132" height="26" rx="13" fill="#FBA100"/>
 		<text x="722" y="764" text-anchor="middle" font-size="13" font-weight="600" fill="#091111">New collection</text>
 		<rect x="800" y="746" width="150" height="26" rx="13" fill="#01383A"/>
@@ -99,6 +107,14 @@
 		<rect x="924" y="958" width="120" height="44" rx="8" fill="#60ADB0"/>
 		<rect x="920" y="954" width="128" height="52" rx="11" fill="none" stroke="#89CBCE" stroke-width="2"/>
 		<text x="984" y="985" text-anchor="middle" font-size="15" font-weight="600" fill="#002021">Focus</text>
-		<text x="656" y="1054" font-size="15" font-weight="600" fill="#FFBB69">Featured: Rare manuscripts</text>
+		<rect x="656" y="1026" width="108" height="28" rx="6" fill="#0F3118" stroke="#2CB35A"/>
+		<text x="710" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#2CB35A">Success</text>
+		<rect x="772" y="1026" width="108" height="28" rx="6" fill="#401F0A" stroke="#F27C2A"/>
+		<text x="826" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#F27C2A">Warning</text>
+		<rect x="888" y="1026" width="108" height="28" rx="6" fill="#421C19" stroke="#FB716A"/>
+		<text x="942" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#FB716A">Danger</text>
+		<rect x="1004" y="1026" width="108" height="28" rx="6" fill="#132946" stroke="#509EFF"/>
+		<text x="1058" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#509EFF">Info</text>
+		<text x="656" y="1098" font-size="15" font-weight="600" fill="#FFBB69">Featured: Rare manuscripts</text>
 	</g>
 </svg>
