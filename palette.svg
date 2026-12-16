@@ -76,8 +76,8 @@
 		<rect x="356" y="958" width="120" height="44" rx="8" fill="#027E82"/>
 		<rect x="352" y="954" width="128" height="52" rx="11" fill="none" stroke="#027E82" stroke-width="2"/>
 		<text x="416" y="985" text-anchor="middle" font-size="15" font-weight="600" fill="#FFFFFF">Focus</text>
-		<rect x="88" y="1026" width="108" height="28" rx="6" fill="#E0F7E4" stroke="#007E38"/>
-		<text x="142" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#007E38">Success</text>
+		<rect x="88" y="1026" width="108" height="28" rx="6" fill="#E0F7E4" stroke="#007132"/>
+		<text x="142" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#007132">Success</text>
 		<rect x="204" y="1026" width="108" height="28" rx="6" fill="#FFECE2" stroke="#AE5001"/>
 		<text x="258" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#AE5001">Warning</text>
 		<rect x="320" y="1026" width="108" height="28" rx="6" fill="#FFEBE9" stroke="#C13C3B"/>
@@ -107,8 +107,8 @@
 		<rect x="924" y="958" width="120" height="44" rx="8" fill="#60ADB0"/>
 		<rect x="920" y="954" width="128" height="52" rx="11" fill="none" stroke="#89CBCE" stroke-width="2"/>
 		<text x="984" y="985" text-anchor="middle" font-size="15" font-weight="600" fill="#002021">Focus</text>
-		<rect x="656" y="1026" width="108" height="28" rx="6" fill="#0F3118" stroke="#2CB35A"/>
-		<text x="710" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#2CB35A">Success</text>
+		<rect x="656" y="1026" width="108" height="28" rx="6" fill="#0F3118" stroke="#6CE98D"/>
+		<text x="710" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#6CE98D">Success</text>
 		<rect x="772" y="1026" width="108" height="28" rx="6" fill="#401F0A" stroke="#F27C2A"/>
 		<text x="826" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#F27C2A">Warning</text>
 		<rect x="888" y="1026" width="108" height="28" rx="6" fill="#421C19" stroke="#FB716A"/>

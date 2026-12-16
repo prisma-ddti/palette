@@ -18,7 +18,7 @@ Amber menjadi pasangan teal karena merah sudah dipakai untuk tanda bahaya.
 
 | Status     | Dipakai untuk                    | Mode terang | Mode gelap |
 | ---------- | -------------------------------- | ----------- | ---------- |
-| Sukses     | Proses berhasil                  | `#007E38`   | `#2CB35A`  |
+| Sukses     | Proses berhasil                  | `#007132`   | `#6CE98D`  |
 | Peringatan | Hal yang perlu perhatian         | `#AE5001`   | `#F27C2A`  |
 | Bahaya     | Kesalahan atau tindakan berisiko | `#C13C3B`   | `#FB716A`  |
 | Info       | Informasi umum                   | `#0D6BCC`   | `#509EFF`  |
@@ -81,7 +81,7 @@ Mode mengikuti pengaturan perangkat pengguna.
 	--color-on-accent: #091111;
 	--color-accent-text: light-dark(#9d6300, #ffbb69);
 
-	--color-success: light-dark(#007e38, #2cb35a);
+	--color-success: light-dark(#007132, #6ce98d);
 	--color-on-success: light-dark(#ffffff, #091111);
 	--color-success-subtle: light-dark(#e0f7e4, #0f3118);
 
