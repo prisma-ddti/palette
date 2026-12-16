@@ -3,7 +3,7 @@
 Dokumen ini berisi panduan warna untuk aplikasi dan desain Perpustakaan dan Kearsipan UNISMA.
 Semua pasangan warna di dokumen ini mudah dibaca dan memenuhi standar aksesibilitas WCAG 2.2 level AA.
 
-![Palet warna: warna primer teal, warna aksen amber, skala teal, netral, dan amber, warna status, serta contoh antarmuka mode terang dan mode gelap](palette.svg)
+![Palet warna: warna primer teal, warna aksen amber, skala teal, netral, dan amber, warna status, warna grafik, serta contoh antarmuka mode terang dan mode gelap](palette.svg)
 
 ## Warna Utama
 
@@ -24,6 +24,23 @@ Amber menjadi pasangan teal karena merah sudah dipakai untuk tanda bahaya.
 | Info       | Informasi umum                   | `#0D6BCC`   | `#509EFF`  |
 
 Peringatan memakai oranye agar tidak tertukar dengan amber.
+
+## Warna Grafik
+
+Pakai warna ini untuk diagram batang, garis, atau lingkaran, sesuai urutan seri.
+
+| Seri | Warna      | Mode terang | Mode gelap |
+| ---- | ---------- | ----------- | ---------- |
+| 1    | Teal       | `#027E82`   | `#60ADB0`  |
+| 2    | Amber      | `#C98000`   | `#FBA100`  |
+| 3    | Merah bata | `#993A2E`   | `#D67161`  |
+| 4    | Ungu       | `#8B85DE`   | `#8B85DE`  |
+| 5    | Hijau      | `#2CA470`   | `#76E5AD`  |
+| 6    | Merah muda | `#B566A5`   | `#FFAAEC`  |
+
+- Satu grafik memakai paling banyak 6 warna. Gabungkan kategori sisanya menjadi "Lainnya".
+- Selalu tampilkan label atau legenda.
+- Warna grafik bukan warna status. Hijau di grafik tidak berarti sukses.
 
 ## Mode Terang dan Mode Gelap
 
@@ -96,6 +113,13 @@ Mode mengikuti pengaturan perangkat pengguna.
 	--color-info: light-dark(#0d6bcc, #509eff);
 	--color-on-info: light-dark(#ffffff, #091111);
 	--color-info-subtle: light-dark(#e7f1ff, #132946);
+
+	--color-chart-1: light-dark(#027e82, #60adb0);
+	--color-chart-2: light-dark(#c98000, #fba100);
+	--color-chart-3: light-dark(#993a2e, #d67161);
+	--color-chart-4: #8b85de;
+	--color-chart-5: light-dark(#2ca470, #76e5ad);
+	--color-chart-6: light-dark(#b566a5, #ffaaec);
 
 	--color-focus-ring: light-dark(#027e82, #89cbce);
 }

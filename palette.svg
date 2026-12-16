@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1192" viewBox="0 0 1200 1192" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1544" viewBox="0 0 1200 1544" role="img" aria-labelledby="title desc">
 	<title id="title">Color palette of Perpustakaan dan Kearsipan UNISMA</title>
-	<desc id="desc">Primary teal #027E82, accent amber #FBA100, teal, neutral, and amber scales, status colors, and sample interfaces in light mode and dark mode.</desc>
+	<desc id="desc">Primary teal #027E82, accent amber #FBA100, teal, neutral, and amber scales, status colors, sample interfaces, and sample bar, line, and donut charts in light mode and dark mode.</desc>
 	<style>
 		text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 		.title { font-size: 26px; font-weight: 700; fill: #192121; }
@@ -12,7 +12,7 @@
 		.sw { stroke: #CCD7D7; stroke-width: 1; }
 	</style>
 
-	<rect width="1200" height="1192" fill="#EDF4F4"/>
+	<rect width="1200" height="1544" fill="#EDF4F4"/>
 	<text x="40" y="56" class="title">Perpustakaan dan Kearsipan UNISMA · Color Palette</text>
 
 	<text x="40" y="100" class="label">Brand colors</text>
@@ -116,5 +116,75 @@
 		<rect x="1004" y="1026" width="108" height="28" rx="6" fill="#132946" stroke="#509EFF"/>
 		<text x="1058" y="1045" text-anchor="middle" font-size="13" font-weight="600" fill="#509EFF">Info</text>
 		<text x="656" y="1098" font-size="15" font-weight="600" fill="#FFBB69">Featured: Rare manuscripts</text>
+	</g>
+
+	<text x="40" y="1192" class="label">Chart colors</text>
+
+	<g>
+		<rect x="40" y="1204" width="552" height="300" rx="16" fill="#FFFFFF" stroke="#DCE7E7"/>
+		<text x="64" y="1236" font-size="16" font-weight="600" fill="#192121">Light mode</text>
+		<g font-size="12" fill="#5C6566">
+			<rect x="64" y="1251" width="10" height="10" rx="2" fill="#027E82"/><text x="80" y="1260">Books</text>
+			<rect x="148" y="1251" width="10" height="10" rx="2" fill="#C98000"/><text x="164" y="1260">Journals</text>
+			<rect x="232" y="1251" width="10" height="10" rx="2" fill="#993A2E"/><text x="248" y="1260">Theses</text>
+			<rect x="316" y="1251" width="10" height="10" rx="2" fill="#8B85DE"/><text x="332" y="1260">Archives</text>
+			<rect x="400" y="1251" width="10" height="10" rx="2" fill="#2CA470"/><text x="416" y="1260">E-books</text>
+			<rect x="484" y="1251" width="10" height="10" rx="2" fill="#B566A5"/><text x="500" y="1260">Other</text>
+		</g>
+		<line x1="64" y1="1474" x2="220" y2="1474" stroke="#DCE7E7"/>
+		<rect x="68" y="1324" width="18" height="150" rx="2" fill="#027E82"/>
+		<rect x="94" y="1359" width="18" height="115" rx="2" fill="#C98000"/>
+		<rect x="120" y="1384" width="18" height="90" rx="2" fill="#993A2E"/>
+		<rect x="146" y="1344" width="18" height="130" rx="2" fill="#8B85DE"/>
+		<rect x="172" y="1404" width="18" height="70" rx="2" fill="#2CA470"/>
+		<rect x="198" y="1429" width="18" height="45" rx="2" fill="#B566A5"/>
+		<line x1="240" y1="1474" x2="392" y2="1474" stroke="#DCE7E7"/>
+		<g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+			<polyline points="244,1424 280,1394 316,1404 352,1364 388,1334" stroke="#027E82"/>
+			<polyline points="244,1454 280,1434 316,1444 352,1419 388,1409" stroke="#C98000"/>
+			<polyline points="244,1384 280,1404 316,1374 352,1389 388,1354" stroke="#993A2E"/>
+		</g>
+		<g fill="none" stroke-width="24" transform="rotate(-90 496 1384)">
+			<circle cx="496" cy="1384" r="62" stroke="#027E82" stroke-dasharray="114.87 389.56" stroke-dashoffset="0"/>
+			<circle cx="496" cy="1384" r="62" stroke="#C98000" stroke-dasharray="83.70 389.56" stroke-dashoffset="-116.87"/>
+			<circle cx="496" cy="1384" r="62" stroke="#993A2E" stroke-dasharray="60.33 389.56" stroke-dashoffset="-202.57"/>
+			<circle cx="496" cy="1384" r="62" stroke="#8B85DE" stroke-dasharray="52.54 389.56" stroke-dashoffset="-264.90"/>
+			<circle cx="496" cy="1384" r="62" stroke="#2CA470" stroke-dasharray="36.96 389.56" stroke-dashoffset="-319.44"/>
+			<circle cx="496" cy="1384" r="62" stroke="#B566A5" stroke-dasharray="29.16 389.56" stroke-dashoffset="-358.40"/>
+		</g>
+	</g>
+
+	<g>
+		<rect x="608" y="1204" width="552" height="300" rx="16" fill="#091111" stroke="#464F4F"/>
+		<text x="632" y="1236" font-size="16" font-weight="600" fill="#F6FAFA">Dark mode</text>
+		<g font-size="12" fill="#9CA7A7">
+			<rect x="632" y="1251" width="10" height="10" rx="2" fill="#60ADB0"/><text x="648" y="1260">Books</text>
+			<rect x="716" y="1251" width="10" height="10" rx="2" fill="#FBA100"/><text x="732" y="1260">Journals</text>
+			<rect x="800" y="1251" width="10" height="10" rx="2" fill="#D67161"/><text x="816" y="1260">Theses</text>
+			<rect x="884" y="1251" width="10" height="10" rx="2" fill="#8B85DE"/><text x="900" y="1260">Archives</text>
+			<rect x="968" y="1251" width="10" height="10" rx="2" fill="#76E5AD"/><text x="984" y="1260">E-books</text>
+			<rect x="1052" y="1251" width="10" height="10" rx="2" fill="#FFAAEC"/><text x="1068" y="1260">Other</text>
+		</g>
+		<line x1="632" y1="1474" x2="788" y2="1474" stroke="#464F4F"/>
+		<rect x="636" y="1324" width="18" height="150" rx="2" fill="#60ADB0"/>
+		<rect x="662" y="1359" width="18" height="115" rx="2" fill="#FBA100"/>
+		<rect x="688" y="1384" width="18" height="90" rx="2" fill="#D67161"/>
+		<rect x="714" y="1344" width="18" height="130" rx="2" fill="#8B85DE"/>
+		<rect x="740" y="1404" width="18" height="70" rx="2" fill="#76E5AD"/>
+		<rect x="766" y="1429" width="18" height="45" rx="2" fill="#FFAAEC"/>
+		<line x1="808" y1="1474" x2="960" y2="1474" stroke="#464F4F"/>
+		<g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+			<polyline points="812,1424 848,1394 884,1404 920,1364 956,1334" stroke="#60ADB0"/>
+			<polyline points="812,1454 848,1434 884,1444 920,1419 956,1409" stroke="#FBA100"/>
+			<polyline points="812,1384 848,1404 884,1374 920,1389 956,1354" stroke="#D67161"/>
+		</g>
+		<g fill="none" stroke-width="24" transform="rotate(-90 1064 1384)">
+			<circle cx="1064" cy="1384" r="62" stroke="#60ADB0" stroke-dasharray="114.87 389.56" stroke-dashoffset="0"/>
+			<circle cx="1064" cy="1384" r="62" stroke="#FBA100" stroke-dasharray="83.70 389.56" stroke-dashoffset="-116.87"/>
+			<circle cx="1064" cy="1384" r="62" stroke="#D67161" stroke-dasharray="60.33 389.56" stroke-dashoffset="-202.57"/>
+			<circle cx="1064" cy="1384" r="62" stroke="#8B85DE" stroke-dasharray="52.54 389.56" stroke-dashoffset="-264.90"/>
+			<circle cx="1064" cy="1384" r="62" stroke="#76E5AD" stroke-dasharray="36.96 389.56" stroke-dashoffset="-319.44"/>
+			<circle cx="1064" cy="1384" r="62" stroke="#FFAAEC" stroke-dasharray="29.16 389.56" stroke-dashoffset="-358.40"/>
+		</g>
 	</g>
 </svg>
